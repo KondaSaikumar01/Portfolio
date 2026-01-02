@@ -1,0 +1,344 @@
+<link rel="stylesheet" href="styles.css" />
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Konda Saikumar | Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">Konda Saikumar</div>
+    <nav>
+      <ul>
+        <li><a href="#summary">Summary</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+   <header class="navbar">
+  <div class="logo">
+    <img src="profile.jpg" alt="KS logo" class="logo-photo" />
+    <span>Konda Saikumar</span>
+  </div>
+  <nav>
+    <ul>
+      <li><a href="#summary">Summary</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#certifications">Certifications</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section id="home" class="section hero" aria-label="Home">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <p class="eyebrow">Software / Data • Front-End</p>
+        <h1>Hi, I’m <span class="accent">Konda Saikumar</span></h1>
+        <p class="hero-sub">
+          Entry-level Data Scientist & Aspiring Frontend Engineer, building ML solutions
+          and clean web experiences.
+        </p>
+        <p class="hero-tags">
+          Python • SQL • ML • NLP • HTML • CSS • JavaScript • TypeScript
+        </p>
+        <button id="view-projects-btn">View Projects</button>
+      </div>
+      <div class="hero-photo-wrap">
+        <img src="profile.jpg" alt="Photo of Konda Saikumar" class="hero-photo" />
+      </div>
+    </div>
+  </section>
+    <!-- SUMMARY -->
+    <section id="summary" class="section section-alt" aria-label="Professional Summary">
+      <h2>Professional Summary</h2>
+      <p>
+        Entry-level Data Scientist with internship experience in data analysis, preprocessing,
+        model development, and reporting. Comfortable working with real datasets, preparing
+        clean data for analysis, and documenting workflows clearly. Strong foundation in Python,
+        SQL, ML basics, and visualization tools. Eager to contribute as an Associate Data Scientist
+        or Software Engineer while learning from senior engineers and data scientists.
+      </p>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section" aria-label="Experience">
+      <h2>Experience / Internships</h2>
+
+      <article class="item card">
+        <h3>Data Science Intern – Zidio Development (Hybrid)</h3>
+        <p class="item-dates">May 2024 – Jun 2024</p>
+        <ul>
+          <li>
+            Developed Python pipelines for data preprocessing, feature engineering, and analytics,
+            supporting downstream modeling tasks with structured datasets.
+          </li>
+          <li>
+            Collaborated with engineering and analytics teams, aligning outputs with functional
+            requirements.
+          </li>
+          <li>
+            Developed data workflows that reduced manual data handling by <strong>30%</strong>.
+          </li>
+        </ul>
+      </article>
+
+      <article class="item card">
+        <h3>Data Science Intern – Aivariant (Hybrid)</h3>
+        <p class="item-dates">Dec 2023 – Mar 2024</p>
+        <ul>
+          <li>
+            Built and evaluated machine learning models on financial-style datasets using Python
+            and Scikit-learn.
+          </li>
+          <li>
+            Performed data cleansing, enrichment, feature selection, and model comparison.
+          </li>
+          <li>
+            Supported operational workflows including job execution, output monitoring,
+            and documentation.
+          </li>
+          <li>
+            Gained exposure to TensorFlow and PyTorch for deep learning experimentation.
+          </li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section section-alt" aria-label="Projects">
+      <h2>Projects</h2>
+
+      <div class="projects-filter">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="ml">ML / Data</button>
+        <button class="filter-btn" data-filter="frontend">Front-End</button>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card" data-type="ml" tabindex="0">
+          <h3>Fake News Detection using NLP LSTM</h3>
+          <p class="tech">
+            Python • TensorFlow • NLP • LSTM
+          </p>
+          <ul>
+            <li>Developed an NLP-based deep learning model using 43,000+ news articles.</li>
+            <li>Implemented tokenization, sequence padding, LSTM modeling, and performance evaluation.</li>
+            <li>Strengthened experience in deep learning workflows, experimentation, and reporting results.</li>
+          </ul>
+        </article>
+
+        <article class="project-card" data-type="ml" tabindex="0">
+          <h3>Credit Card Fraud Detection – Large-Scale ML</h3>
+          <p class="tech">
+            Python • Pandas • NumPy • Scikit-learn
+          </p>
+          <ul>
+            <li>Built supervised ML models on 6.6+ million transaction records.</li>
+            <li>Handled large-scale data preprocessing and feature engineering.</li>
+            <li>
+              Evaluated models using precision, recall, ROC-AUC, and selected optimal models
+              based on business impact.
+            </li>
+          </ul>
+        </article>
+
+        <article class="project-card" data-type="ml" tabindex="0">
+          <h3>AI-Powered Document Question Answering System</h3>
+          <p class="tech">
+            Python • LLM APIs • LangChain • FastAPI
+          </p>
+          <ul>
+            <li>Built an AI application using LLM APIs to answer user queries over uploaded documents.</li>
+            <li>Implemented prompt handling, document chunking, embeddings, and API-based inference.</li>
+            <li>
+              Demonstrated early exposure to agentic AI systems and production-style AI workflows.
+            </li>
+          </ul>
+        </article>
+
+        <article class="project-card" data-type="frontend" tabindex="0">
+          <h3>Personal Portfolio Website</h3>
+          <p class="tech">
+            HTML • CSS • JavaScript
+          </p>
+          <ul>
+            <li>
+              Built this responsive single-page portfolio site using semantic HTML, modern CSS, and vanilla JavaScript.
+            </li>
+            <li>
+              Implemented smooth navigation, interactive project filtering, and basic accessibility and performance checks using browser DevTools.
+            </li>
+          </ul>
+        </article>
+
+        <article class="project-card" data-type="frontend" tabindex="0">
+          <h3>Front-End Practice for SaaS (CrashPlan-focused)</h3>
+          <p class="tech">
+            HTML • CSS • JavaScript • Git
+          </p>
+          <ul>
+            <li>
+              Developed and iterated on this site to practice front-end development for SaaS-style applications.
+            </li>
+            <li>
+              Focused on clean layout, responsiveness, and collaboration-ready Git workflows.
+            </li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+<section id="skills" class="section" aria-label="Skills">
+  <h2>Technical Skills</h2>
+
+  <h3>Programming</h3>
+  <ul class="skills-list">
+    <li>Python (data structures, OOP, scripting, file handling, exception handling)</li>
+    <li>JavaScript (ES6+)</li>
+    <li>TypeScript (basics)</li>
+    <li>HTML5</li>
+    <li>CSS3</li>
+  </ul>
+
+  <h3>Front-End</h3>
+  <ul class="skills-list">
+    <li>HTML5 &amp; CSS3</li>
+    <li>JavaScript (ES6+)</li>
+    <li>Responsive layouts</li>
+    <li>DOM manipulation &amp; events</li>
+    <li>Basic TypeScript</li>
+    <li>Basic D3.js (visualization)</li>
+  </ul>
+
+  <h3>Deep Learning &amp; AI</h3>
+  <ul class="skills-list">
+    <li>CNN, RNN</li>
+    <li>NLP, Tokenization, Chunking</li>
+    <li>TensorFlow</li>
+    <li>PyTorch (exposure)</li>
+    <li>Workflow automation</li>
+  </ul>
+
+  <h3>Databases &amp; SQL</h3>
+  <ul class="skills-list">
+    <li>SQL (joins, aggregations, analytical queries)</li>
+    <li>Relational databases (SQLite/MySQL-style)</li>
+    <li>Data cleaning &amp; ETL concepts</li>
+    <li>Query optimization</li>
+    <li>Data validation</li>
+  </ul>
+
+  <h3>AI &amp; ML</h3>
+  <ul class="skills-list">
+    <li>Logistic &amp; Linear Regression</li>
+    <li>Decision Trees, Random Forest</li>
+    <li>Naive Bayes, SVM</li>
+    <li>Scikit-learn</li>
+    <li>TensorFlow</li>
+    <li>NLP (TF-IDF, LSTM)</li>
+    <li>Model evaluation &amp; statistical analysis</li>
+    <li>A/B testing (exposure)</li>
+  </ul>
+
+  <h3>Visualization &amp; Analytics</h3>
+  <ul class="skills-list">
+    <li>Seaborn</li>
+    <li>Matplotlib</li>
+    <li>Tableau</li>
+    <li>Power BI</li>
+    <li>EDA with Pandas/NumPy</li>
+    <li>Analytical reports &amp; dashboards</li>
+  </ul>
+
+  <h3>Excel</h3>
+  <ul class="skills-list">
+    <li>VLOOKUP / HLOOKUP</li>
+    <li>Pivot Tables &amp; Pivot Charts</li>
+    <li>Indexing</li>
+    <li>Data validation</li>
+  </ul>
+
+  <h3>Frameworks &amp; Tools</h3>
+  <ul class="skills-list">
+    <li>Streamlit</li>
+    <li>Flask</li>
+    <li>VS Code</li>
+    <li>Jupyter Notebook</li>
+    <li>Git &amp; GitHub</li>
+    <li>REST APIs</li>
+    <li>D3.js (basic)</li>
+  </ul>
+</section>
+    <!-- EDUCATION -->
+    <section id="education" class="section section-alt" aria-label="Education">
+      <h2>Education</h2>
+
+      <article class="item card">
+        <h3>Keshav Memorial College of Engineering – B.Tech, Computer Science Engineering</h3>
+        <p class="item-dates">Aug 2019 – Nov 2023</p>
+        <p>GPA: 6.4 / 10</p>
+      </article>
+
+      <article class="item card">
+        <h3>SR Junior College – MPC</h3>
+        <p class="item-dates">Jul 2017 – Mar 2019</p>
+        <p>GPA: 8.9 / 10</p>
+      </article>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section id="certifications" class="section" aria-label="Certifications">
+      <h2>Certifications & Achievements</h2>
+      <ul>
+        <li>Data Science Internship – Aivariant</li>
+        <li>Data Science and Analytics – Zidio Development</li>
+        <li>SDLC Certification – LinkedIn Learning</li>
+        <li>Learning Excel: Data Analysis – LinkedIn Learning</li>
+        <li>AI/ML Workshop – IIT Hyderabad</li>
+        <li>Participated in World Education Day Fair 2022 – Internshala</li>
+      </ul>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section section-alt" aria-label="Contact">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:kondasaikumar03@gmail.com">kondasaikumar03@gmail.com</a></p>
+      <p>
+        LinkedIn:
+        <a href="https://linkedin.com/in/kondasaikumar01" target="_blank" rel="noreferrer">
+          linkedin.com/in/kondasaikumar01
+        </a>
+      </p>
+      <p>
+        GitHub:
+        <a href="https://github.com/kondasaikumar01" target="_blank" rel="noreferrer">
+          github.com/kondasaikumar01
+        </a>
+      </p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> Konda Saikumar. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+<script src="script.js"></script>
